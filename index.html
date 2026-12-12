@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Giới thiệu phần mềm quản lý cửa hàng Vàng Bạc Kim Phát bằng dữ liệu minh họa.">
+  <title>Vàng Bạc Kim Phát — Bản trình diễn</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap brand"><span class="mark" aria-hidden="true">◇</span><strong>Vàng Bạc Kim Phát</strong><a href="#so-kho">Xem sổ kho mẫu ↓</a></div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">Bản trình diễn</p>
+      <h1>Quản lý tiệm vàng<br>Kim Phát</h1>
+      <p>Theo dõi tồn kho, bảng giá, thu mua và phiếu bán hàng tại quầy. Bản trình diễn dùng dữ liệu minh họa và không ghi nhận giao dịch.</p>
+    </section>
+    <section class="ledger" id="so-kho" aria-labelledby="stock-title">
+      <div class="ledger-head">
+        <div><p class="eyebrow">Dữ liệu minh họa</p><h2 id="stock-title">Sổ kho mẫu</h2></div>
+        <div><label for="metal">Lọc theo chất liệu</label>
+          <select id="metal"><option value="all">Tất cả chất liệu</option><option value="gold">Vàng</option><option value="silver">Bạc</option></select>
+        </div>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Danh sách sản phẩm mẫu">
+        <table>
+          <thead><tr><th scope="col">Sản phẩm</th><th scope="col">Mã sản phẩm</th><th scope="col">Chất liệu</th><th scope="col">Trọng lượng</th></tr></thead>
+          <tbody>
+            <tr data-metal="gold"><th scope="row">Nhẫn trơn</th><td>KP-MẪU-01</td><td>Vàng 9999</td><td>1,00 chỉ</td></tr>
+            <tr data-metal="gold"><th scope="row">Mặt dây chuyền</th><td>KP-MẪU-02</td><td>Vàng 18K</td><td>0,65 chỉ</td></tr>
+            <tr data-metal="silver"><th scope="row">Vòng tay</th><td>KP-MẪU-03</td><td>Bạc 925</td><td>8,50 gram</td></tr>
+            <tr data-metal="silver"><th scope="row">Bông tai</th><td>KP-MẪU-04</td><td>Bạc 925</td><td>3,20 gram</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="count" class="count" role="status">4 sản phẩm mẫu</p>
+    </section>
+    <section class="features" aria-label="Chức năng trong bản vận hành">
+      <article><h2>Kho và tem QR</h2><p>Ghi trọng lượng, giá vốn và tiền công. Tạo tem theo mã sản phẩm để tra cứu tại quầy.</p></article>
+      <article><h2>Phiếu bán và khách hàng</h2><p>Lập phiếu, cập nhật tồn kho và lưu thông tin khách hàng. In phiếu hoặc tải PDF khổ A5 ngang.</p></article>
+      <article><h2>Sao lưu và khôi phục</h2><p>Tải dữ liệu thành tệp JSON hoặc chọn bản sao theo ngày trong ứng dụng quản trị trên Floot.</p></article>
+    </section>
+  </main>
+  <footer class="wrap">Vàng Bạc Kim Phát</footer>
+</body>
+</html>
