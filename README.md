@@ -1,10 +1,5 @@
-# Vàng Bạc Kim Phát · GitHub Pages
+# Vàng Bạc Kim Phát
 
-Trang giới thiệu dùng dữ liệu minh họa. Mở `index.html` để xem trực tiếp hoặc chạy qua máy chủ tĩnh. Bộ lọc hoạt động trong trình duyệt và mọi tài nguyên đều dùng đường dẫn tương đối, kể cả khi trang nằm ở `https://<tài-khoản>.github.io/<tên-kho>/`.
+Địa chỉ GitHub Pages tự chuyển sang [ứng dụng quản trị chính thức trên Floot](https://vang-bac-kim-phat.floot.app/). Đăng nhập bằng tài khoản quản trị của cửa hàng tại địa chỉ đó.
 
-1. Giải nén toàn bộ gói vào thư mục gốc của kho dành cho bản trình diễn. Giữ tệp `.nojekyll`.
-2. Commit và push lên nhánh `main`.
-3. Trong **Settings → Pages → Build and deployment**, chọn **Deploy from a branch**, rồi chọn **main** và **/(root)**.
-4. Mở URL hiển thị trong **Settings → Pages** sau khi triển khai hoàn tất. Chọn **Vàng** và **Bạc** trong bộ lọc để kiểm tra trang.
-
-Nút **Mở ứng dụng quản trị** dẫn đến [Vàng Bạc Kim Phát trên Floot](https://vang-bac-kim-phat.floot.app/). Đăng nhập và lưu dữ liệu cửa hàng trên ứng dụng Floot. Trang GitHub Pages chứa nội dung minh họa.
+Mã nguồn chính thức nằm trên nhánh [`floot-source`](https://github.com/vangbackimphatbg/vang-bac-kim-phat/tree/floot-source). Nhánh `main` cung cấp trang chuyển hướng GitHub Pages.
