@@ -1,0 +1,1 @@
+Jeweler's ledger: precision, warm ivory surfaces and deep burgundy navigation, restrained metallic gold accents, fine rules and tabular numeral columns. Light only; compact, practical pacing optimized for rapid counter work. Vietnamese typography with elegant serif headings and quiet readable sans text. Print receipts monochrome, clean and durable.
