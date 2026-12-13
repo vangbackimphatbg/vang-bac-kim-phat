@@ -3,18 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=https://vang-bac-kim-phat.floot.app/">
-  <title>Vàng Bạc Kim Phát</title>
+  <meta name="description" content="Tải bộ cài và xem cách chạy phần mềm quản lý cửa hàng Vàng Bạc Kim Phát trên Windows.">
+  <title>Vàng Bạc Kim Phát — Bản Windows</title>
   <style>
-    body { margin: 0; padding: 2rem; font-family: system-ui, sans-serif; background: #f8f4ed; color: #671d34; }
-    main { max-width: 34rem; margin: 3rem auto; }
-    a { color: inherit; }
+    *{box-sizing:border-box}
+    :root{color-scheme:light;background:#f7f4ef;color:#2b2221;font:16px/1.55 system-ui,sans-serif}
+    body{margin:0}
+    main{max-width:800px;margin:auto;padding:clamp(20px,6vw,68px) 20px}
+    header{padding:clamp(24px,6vw,50px);background:linear-gradient(120deg,#531c29,#7e2b41);border-radius:18px;color:#fff8e9}
+    h1{font:700 clamp(2rem,7vw,3.25rem)/1.13 Georgia,serif;margin:0 0 12px}
+    h2{font-size:1.24rem;margin:0 0 8px}
+    p{margin:0 0 15px}
+    header p{max-width:34rem;color:#f4dfcd}
+    section{margin-top:20px;padding:22px;background:#fffdf9;border:1px solid #e5dcd0;border-radius:14px}
+    a{color:#781f35}
+    .download{display:inline-block;padding:.65em 1em;border-radius:8px;background:#edcf91;color:#381723;font-weight:700;text-decoration:none}
+    .download:hover{text-decoration:underline}
+    a:focus-visible{outline:3px solid #997039;outline-offset:4px}
+    ol{margin:0;padding-left:1.5rem}
+    li+li{margin-top:7px}
   </style>
 </head>
 <body>
   <main>
-    <h1>Vàng Bạc Kim Phát</h1>
-    <p><a href="https://vang-bac-kim-phat.floot.app/">Mở ứng dụng quản trị</a></p>
+    <header>
+      <h1>Vàng Bạc Kim Phát</h1>
+      <p>Phần mềm quản lý tiệm vàng cho Windows. Quản lý nhập hàng, tồn kho, tem QR, bán hàng, thu đổi và công nợ.</p>
+      <a class="download" href="https://raw.githubusercontent.com/vangbackimphatbg/vang-bac-kim-phat/windows-source/Kim-Phat-Ma-Nguon-Windows.zip">Tải bản Windows (.zip)</a>
+    </header>
+    <section>
+      <h2>Cách mở trên Windows</h2>
+      <ol>
+        <li>Giải nén gói tải xuống. Cài Node.js 24 trở lên nếu máy chưa có.</li>
+        <li>Mở thư mục <b>VangBac</b> và chạy <b>Mo-So-Vang.cmd</b>.</li>
+        <li>Đặt mật khẩu quản trị khi mở lần đầu.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Nơi lưu dữ liệu</h2>
+      <p>Bản Windows lưu giao dịch trên máy tính chạy ứng dụng. Trang này cung cấp bản tải và hướng dẫn cài đặt.</p>
+      <a href="https://github.com/vangbackimphatbg/vang-bac-kim-phat/blob/windows-source/Kim-Phat-Ma-Nguon-Windows.zip">Xem gói mã nguồn trên GitHub</a>
+    </section>
   </main>
 </body>
 </html>
